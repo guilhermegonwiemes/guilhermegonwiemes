@@ -68,22 +68,11 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
 
 ### Teammates
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://github.com/Valcones47">
-        <img src="https://github.com/Valcones47.png?size=96" width="48" height="48" alt="Valcones47" /><br />
-        <sub><b>Valcones47</b></sub>
-      </a>
-    </td>
-    <td align="center" width="120">
-      <a href="https://github.com/DaviPohl">
-        <img src="https://github.com/DaviPohl.png?size=96" width="48" height="48" alt="DaviPohl" /><br />
-        <sub><b>DaviPohl</b></sub>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/Valcones47"><img src="icons/teammate-valcones.png" width="72" height="72" alt="Valcones47" title="Valcones47" /></a>
+  &nbsp;
+  <a href="https://github.com/DaviPohl"><img src="icons/teammate-davi.png" width="72" height="72" alt="DaviPohl" title="DaviPohl" /></a>
+</p>
 
 ## Featured Projects
 
