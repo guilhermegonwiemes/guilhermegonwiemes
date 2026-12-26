@@ -1,20 +1,20 @@
 # Hi there, I'm Guilherme Gon Wiemes
 
-Systems Development Student | LinCastr Founder | Robotics & Industry 4.0 Competitor
+Systems Development Student · LinCastr Founder · Robotics & Industry 4.0 Competitor
 
-I am a Systems Development student passionate about building scalable software solutions and applying technology to real-world hardware and automation systems.
+I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one — mostly just because it's fun.
 
-I use CachyOS and end up building whatever I find missing on Linux. When something doesn't feel efficient enough, I build a better version — mostly just because it's fun.
+[Email](mailto:guilherme.wiemes@gmail.com) · [LinCastr](https://github.com/LinCastr)
 
----
+<p align="center">
+  <img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automation, and whatever Linux is missing. If a tool gets in my way, I build a better one." />
+</p>
 
-## 💻 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="tech-stack.svg" alt="Python, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
-
----
 
 ## Key Achievements
 
@@ -50,8 +50,6 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
   </tr>
 </table>
 
----
-
 ## Organizations
 
 <table>
@@ -68,8 +66,6 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
   </tr>
 </table>
 
----
-
 ## Featured Projects
 
 <table>
@@ -81,7 +77,7 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
     </td>
     <td>
       <a href="https://github.com/LinCastr/linmin-vpn"><strong>linmin-vpn</strong></a><br />
-      Native Linux front end for Radmin VPN — system tray, no terminal, no sudo prompts. Built with Rust + Slint.
+      Native Linux front end for Radmin VPN — system tray, no terminal, no sudo prompts. Built with Rust.
     </td>
   </tr>
   <tr>
@@ -92,7 +88,7 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
     </td>
     <td>
       <a href="https://github.com/LinCastr/lin-mods"><strong>lin-mods</strong></a><br />
-      Native Linux mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games — Nexus Mods, Thunderstore, GameBanana, profiles, and full rollback. Built with Rust + Slint.
+      Native Linux mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games — Nexus Mods, Thunderstore, GameBanana, profiles, and full rollback. Built with Rust.
     </td>
   </tr>
   <tr>
@@ -107,9 +103,3 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
     </td>
   </tr>
 </table>
-
----
-
-<p align="center">
-  <img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automation, and whatever Linux is missing. If a tool gets in my way, I build a better one." />
-</p>
