@@ -102,4 +102,15 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
       Native Linux bootstrapper, Wine/DXVK manager, portable AppImage, and AI Game Studio for Roblox Studio on Linux. Built with Rust.
     </td>
   </tr>
+  <tr>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/hollow-wired">
+        <img src="icons/hollow-wired.png" width="52" height="52" alt="hollow-wired" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/LinCastr/hollow-wired"><strong>hollow-wired</strong></a><br />
+      Responsive, hardware-accelerated Hyprland desktop shell powered by Quickshell, Lua, dynamic Material You theming, and hybrid GPU orchestration.
+    </td>
+  </tr>
 </table>
