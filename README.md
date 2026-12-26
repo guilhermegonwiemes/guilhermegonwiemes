@@ -63,7 +63,7 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 ## 💻 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,nodejs,rust,lua,bash,qt,mysql,docker,github,linux,arch,windows" alt="Python, JavaScript, Node.js, Rust, Lua, Bash, Qt, MySQL, Docker, GitHub, Linux, Arch, Windows" />
+  <img src="tech-stack.svg" alt="Python, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, Slint, MySQL, Docker, GitHub, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
 
 ---
