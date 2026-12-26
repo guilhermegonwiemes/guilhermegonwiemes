@@ -20,7 +20,7 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 
 ---
 
-## LinCastr Founder
+## Organizations
 
 <table>
   <tr>
