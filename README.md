@@ -66,12 +66,12 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
   </tr>
 </table>
 
-### Teammates
+## My Team
 
 <p>
-  <a href="https://github.com/Valcones47"><img src="icons/teammate-valcones.png" width="72" height="72" alt="Valcones47" title="Valcones47" /></a>
-  &nbsp;
-  <a href="https://github.com/DaviPohl"><img src="icons/teammate-davi.png" width="72" height="72" alt="DaviPohl" title="DaviPohl" /></a>
+  <a href="https://github.com/guilhermegonwiemes"><img src="icons/guilherme-v2.png" width="64" height="64" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
+  <a href="https://github.com/Valcones47"><img src="icons/vitor-v2.png" width="64" height="64" alt="Vitor Gabriel de Oliveira" title="Vitor Gabriel de Oliveira" /></a>
+  <a href="https://github.com/DaviPohl"><img src="icons/team-davi.png" width="64" height="64" alt="DaviPohl" title="DaviPohl" /></a>
 </p>
 
 ## Featured Projects
