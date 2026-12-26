@@ -29,10 +29,18 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
       </ul>
     </td>
   </tr>
+  <tr>
+    <td width="116" align="center">
+      <img src="icons/worldskills-block.svg" width="68" height="68" alt="Isometric cube" />
+    </td>
+    <td>
+      <strong>WorldSkills Competition</strong>
+      <ul>
+        <li>1st Place Regional Champion (Santa Catarina, Brazil) — Industry 4.0 (#48)</li>
+      </ul>
+    </td>
+  </tr>
 </table>
-
-**WorldSkills Competition**
-* 1st Place Regional Champion (Santa Catarina, Brazil) — Industry 4.0 (#48)
 
 ---
 
