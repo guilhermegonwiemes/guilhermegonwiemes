@@ -10,10 +10,26 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 
 ## Key Achievements
 
-**FIRST LEGO League Challenge (Robo Rangers team)**
-* 2nd Place Champion's Award — Georgia Ramblin' Robots Invitational Championship (June 2026)
-* 12th Place Overall (out of 114 elite teams) — Brazilian National Championship
-* 1st Place Champion's Award — Santa Catarina Regional Championship (UNEARTHED Season)
+<table>
+  <tr>
+    <td width="116" align="center">
+      <a href="https://www.firstinspires.org/community/alumni">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="icons/first-alumni-dark.png" />
+          <img src="icons/first-alumni-light.png" width="84" alt="FIRST® Alumni" />
+        </picture>
+      </a>
+    </td>
+    <td>
+      <strong><em>FIRST</em>® LEGO® League Challenge (Robo Rangers team)</strong> — <em>FIRST</em>® Alumni
+      <ul>
+        <li>2nd Place Champion's Award — Georgia Ramblin' Robots Invitational Championship (June 2026)</li>
+        <li>12th Place Overall (out of 114 elite teams) — Brazilian National Championship</li>
+        <li>1st Place Champion's Award — Santa Catarina Regional Championship (UNEARTHED Season)</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 **WorldSkills Competition**
 * 1st Place Regional Champion (Santa Catarina, Brazil) — Industry 4.0 (#48)
@@ -81,9 +97,9 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="tech-stack.svg" alt="Python, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, Slint, MySQL, Docker, GitHub, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
+  <img src="tech-stack.svg" alt="Python, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
 
 ---
 
-<img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Slint, Python, JS, Rust, Lua, Bash. Software, automation, and whatever Linux is missing. If a tool gets in my way, I build a better one." />
+<img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automation, and whatever Linux is missing. If a tool gets in my way, I build a better one." />
