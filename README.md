@@ -1,6 +1,6 @@
 # Hi there, I'm Guilherme Gon Wiemes
 
-Systems Development Student | Robotics Competitor | Industry 4.0 Competitor
+Systems Development Student | LinCastr Founder | Robotics & Industry 4.0 Competitor
 
 I am a Systems Development student passionate about building scalable software solutions and applying technology to real-world hardware and automation systems.
 
@@ -17,6 +17,24 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 
 **WorldSkills Competition**
 * 1st Place Regional Champion (Santa Catarina, Brazil) — Industry 4.0 (#48)
+
+---
+
+## LinCastr Founder
+
+<table>
+  <tr>
+    <td width="88" align="center">
+      <a href="https://github.com/LinCastr">
+        <img src="icons/lincastr.png" width="60" height="60" alt="LinCastr" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/LinCastr"><strong>LinCastr</strong></a> — <em>Founder</em><br />
+      We bring software to Linux. Building native open-source tools and ports for the apps people rely on every day — Linux first, practical, and free of bloat.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -62,7 +80,7 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 
 ## 💻 Tech Stack
 
-<p>
+<p align="center">
   <img src="tech-stack.svg" alt="Python, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, Slint, MySQL, Docker, GitHub, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
 
