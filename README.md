@@ -2,7 +2,7 @@
 
 Systems Development Student · LinCastr Founder · Robotics & Industry 4.0 Competitor
 
-I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one — mostly just because it's fun.
+I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one, mostly just because it's fun.
 
 [Email](mailto:guilherme.wiemes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-gon-wiemes-879920402/) · [LinCastr](https://github.com/LinCastr)
 
@@ -29,11 +29,11 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
       </a>
     </td>
     <td>
-      <strong><em>FIRST</em>® LEGO® League Challenge (Robo Rangers team)</strong> — <em>FIRST</em>® Alumni
+      <strong><em>FIRST</em>® LEGO® League Challenge (Robo Rangers team)</strong> · <em>FIRST</em>® Alumni
       <ul>
-        <li>2nd Place Champion's Award — Georgia Ramblin' Robots Invitational Championship (June 2026)</li>
-        <li>12th Place Overall (out of 114 elite teams) — Brazilian National Championship</li>
-        <li>1st Place Champion's Award — Santa Catarina Regional Championship (UNEARTHED Season)</li>
+        <li>2nd Place Champion's Award, Georgia Ramblin' Robots Invitational Championship (June 2026)</li>
+        <li>12th Place Overall (out of 114 elite teams), Brazilian National Championship</li>
+        <li>1st Place Champion's Award, Santa Catarina Regional Championship (UNEARTHED Season)</li>
       </ul>
     </td>
   </tr>
@@ -44,7 +44,7 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
     <td>
       <strong>WorldSkills Competition</strong>
       <ul>
-        <li>1st Place Regional Champion (Santa Catarina, Brazil) — Industry 4.0 (#48)</li>
+        <li>1st Place Regional Champion (Santa Catarina, Brazil), Industry 4.0 (#48)</li>
       </ul>
     </td>
   </tr>
@@ -61,18 +61,28 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
     </td>
     <td>
       <a href="https://github.com/LinCastr/linmin-vpn"><strong>linmin-vpn</strong></a><br />
-      Native Linux front end for Radmin VPN — system tray, no terminal, no sudo prompts.
+      Native Linux front end for Radmin VPN: system tray, no terminal, no sudo prompts.
+    </td>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/linmin-vpn/stargazers">
+        <img src="https://img.shields.io/github/stars/LinCastr/linmin-vpn?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="linmin-vpn stars" />
+      </a>
     </td>
   </tr>
   <tr>
     <td width="76" align="center">
-      <a href="https://github.com/LinCastr/lin-mods">
+      <a href="https://github.com/LinCastr/linmods">
         <img src="icons/lin-mods.svg" width="52" height="52" alt="lin-mods" />
       </a>
     </td>
     <td>
-      <a href="https://github.com/LinCastr/lin-mods"><strong>lin-mods</strong></a><br />
-      Native Linux mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games — Nexus Mods, Thunderstore, GameBanana, profiles, and full rollback.
+      <a href="https://github.com/LinCastr/linmods"><strong>lin-mods</strong></a><br />
+      Native Linux mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games: Nexus Mods, Thunderstore, GameBanana, profiles, and full rollback.
+    </td>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/linmods/stargazers">
+        <img src="https://img.shields.io/github/stars/LinCastr/linmods?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="lin-mods stars" />
+      </a>
     </td>
   </tr>
   <tr>
@@ -85,6 +95,11 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
       <a href="https://github.com/LinCastr/linblox-studio"><strong>linblox-studio</strong></a><br />
       Native Linux bootstrapper, Wine/DXVK manager, portable AppImage, and AI Game Studio for Roblox Studio on Linux.
     </td>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/linblox-studio/stargazers">
+        <img src="https://img.shields.io/github/stars/LinCastr/linblox-studio?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="linblox-studio stars" />
+      </a>
+    </td>
   </tr>
   <tr>
     <td width="76" align="center">
@@ -95,6 +110,11 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
     <td>
       <a href="https://github.com/LinCastr/hollow-wired"><strong>hollow-wired</strong></a><br />
       Responsive, hardware-accelerated Hyprland desktop shell powered by Quickshell, Lua, dynamic Material You theming, and hybrid GPU orchestration.
+    </td>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/hollow-wired/stargazers">
+        <img src="https://img.shields.io/github/stars/LinCastr/hollow-wired?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="hollow-wired stars" />
+      </a>
     </td>
   </tr>
 </table>
@@ -109,8 +129,8 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
       </a>
     </td>
     <td>
-      <a href="https://github.com/LinCastr"><strong>LinCastr</strong></a> — <em>Founder</em><br />
-      We bring software to Linux. Building native open-source tools and ports for the apps people rely on every day — Linux first, practical, and free of bloat.
+      <a href="https://github.com/LinCastr"><strong>LinCastr</strong></a> · <em>Founder</em><br />
+      We bring software to Linux. Building native open-source tools and ports for the apps people rely on every day: Linux first, practical, and free of bloat.
     </td>
   </tr>
 </table>
