@@ -4,7 +4,7 @@ Systems Development Student · LinCastr Founder · Robotics & Industry 4.0 Compe
 
 I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one — mostly just because it's fun.
 
-[Email](mailto:guilherme.wiemes@gmail.com) · [LinCastr](https://github.com/LinCastr)
+[Email](mailto:guilherme.wiemes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-gon-wiemes-879920402/) · [LinCastr](https://github.com/LinCastr)
 
 <p align="center">
   <img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automation, and whatever Linux is missing. If a tool gets in my way, I build a better one." />
@@ -50,6 +50,55 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
   </tr>
 </table>
 
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/linmin-vpn">
+        <img src="icons/linmin-vpn.svg" width="52" height="52" alt="linmin-vpn" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/LinCastr/linmin-vpn"><strong>linmin-vpn</strong></a><br />
+      Native Linux front end for Radmin VPN — system tray, no terminal, no sudo prompts.
+    </td>
+  </tr>
+  <tr>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/lin-mods">
+        <img src="icons/lin-mods.svg" width="52" height="52" alt="lin-mods" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/LinCastr/lin-mods"><strong>lin-mods</strong></a><br />
+      Native Linux mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games — Nexus Mods, Thunderstore, GameBanana, profiles, and full rollback.
+    </td>
+  </tr>
+  <tr>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/linblox-studio">
+        <img src="icons/linblox-studio.svg" width="52" height="52" alt="linblox-studio" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/LinCastr/linblox-studio"><strong>linblox-studio</strong></a><br />
+      Native Linux bootstrapper, Wine/DXVK manager, portable AppImage, and AI Game Studio for Roblox Studio on Linux.
+    </td>
+  </tr>
+  <tr>
+    <td width="76" align="center">
+      <a href="https://github.com/LinCastr/hollow-wired">
+        <img src="icons/hollow-wired.png" width="52" height="52" alt="hollow-wired" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/LinCastr/hollow-wired"><strong>hollow-wired</strong></a><br />
+      Responsive, hardware-accelerated Hyprland desktop shell powered by Quickshell, Lua, dynamic Material You theming, and hybrid GPU orchestration.
+    </td>
+  </tr>
+</table>
+
 ## Organizations
 
 <table>
@@ -71,54 +120,5 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
 <p>
   <a href="https://github.com/guilhermegonwiemes"><img src="icons/guilherme-v2.png" width="110" height="110" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
   <a href="https://github.com/Valcones47"><img src="icons/vitor-v2.png" width="110" height="110" alt="Vitor Gabriel de Oliveira" title="Vitor Gabriel de Oliveira" /></a>
-  <a href="https://github.com/DaviPohl"><img src="icons/team-davi.png" width="110" height="110" alt="DaviPohl" title="DaviPohl" /></a>
+  <a href="https://github.com/DaviPohl"><img src="icons/team-davi.png" width="110" height="110" alt="Davi Pohl" title="Davi Pohl" /></a>
 </p>
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="76" align="center">
-      <a href="https://github.com/LinCastr/linmin-vpn">
-        <img src="icons/linmin-vpn.svg" width="52" height="52" alt="linmin-vpn" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/LinCastr/linmin-vpn"><strong>linmin-vpn</strong></a><br />
-      Native Linux front end for Radmin VPN — system tray, no terminal, no sudo prompts. Built with Rust.
-    </td>
-  </tr>
-  <tr>
-    <td width="76" align="center">
-      <a href="https://github.com/LinCastr/lin-mods">
-        <img src="icons/lin-mods.svg" width="52" height="52" alt="lin-mods" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/LinCastr/lin-mods"><strong>lin-mods</strong></a><br />
-      Native Linux mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games — Nexus Mods, Thunderstore, GameBanana, profiles, and full rollback. Built with Rust.
-    </td>
-  </tr>
-  <tr>
-    <td width="76" align="center">
-      <a href="https://github.com/LinCastr/linblox-studio">
-        <img src="icons/linblox-studio.svg" width="52" height="52" alt="linblox-studio" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/LinCastr/linblox-studio"><strong>linblox-studio</strong></a><br />
-      Native Linux bootstrapper, Wine/DXVK manager, portable AppImage, and AI Game Studio for Roblox Studio on Linux. Built with Rust.
-    </td>
-  </tr>
-  <tr>
-    <td width="76" align="center">
-      <a href="https://github.com/LinCastr/hollow-wired">
-        <img src="icons/hollow-wired.png" width="52" height="52" alt="hollow-wired" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/LinCastr/hollow-wired"><strong>hollow-wired</strong></a><br />
-      Responsive, hardware-accelerated Hyprland desktop shell powered by Quickshell, Lua, dynamic Material You theming, and hybrid GPU orchestration.
-    </td>
-  </tr>
-</table>
