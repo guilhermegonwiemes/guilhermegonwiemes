@@ -8,6 +8,14 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 
 ---
 
+## 💻 Tech Stack
+
+<p align="center">
+  <img src="tech-stack.svg" alt="Python, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
+</p>
+
+---
+
 ## Key Achievements
 
 <table>
@@ -102,12 +110,6 @@ I use CachyOS and end up building whatever I find missing on Linux. When somethi
 
 ---
 
-## 💻 Tech Stack
-
 <p align="center">
-  <img src="tech-stack.svg" alt="Python, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
+  <img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automation, and whatever Linux is missing. If a tool gets in my way, I build a better one." />
 </p>
-
----
-
-<img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automation, and whatever Linux is missing. If a tool gets in my way, I build a better one." />
