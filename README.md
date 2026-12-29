@@ -1,6 +1,6 @@
 # Hi there, I'm Guilherme Gon Wiemes
 
-Systems Development Student · LinCastr Founder · Robotics & Industry 4.0 Competitor
+Systems Development Student · LinCastr Co-Founder · Robotics & Industry 4.0 Competitor
 
 I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one, mostly just because it's fun.
 
@@ -129,7 +129,7 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
       </a>
     </td>
     <td>
-      <a href="https://github.com/LinCastr"><strong>LinCastr</strong></a> · <em>Founder</em><br />
+      <a href="https://github.com/LinCastr"><strong>LinCastr</strong></a> · <em>Co-Founder</em><br />
       We bring software to Linux. Building native open-source tools and ports for the apps people rely on every day: Linux first, practical, and free of bloat.
     </td>
   </tr>
