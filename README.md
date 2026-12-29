@@ -16,6 +16,17 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
   <img src="tech-stack.svg" alt="Python, HTML, CSS, JavaScript, Node.js, Node-RED, MQTT, OPC UA, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
 
+<details>
+<summary>Full stack as text</summary>
+
+- **Languages:** Python, JavaScript, Rust, Lua, Bash, HTML, CSS
+- **Industrial and robotics:** Node-RED, MQTT, OPC UA, PolyScope
+- **Frameworks and data:** Node.js, Qt, MySQL
+- **Tools:** Git, GitHub, Docker
+- **Systems:** Linux, Arch, CachyOS, Hyprland, Windows
+
+</details>
+
 ## Key Achievements
 
 <table>
