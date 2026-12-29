@@ -50,6 +50,19 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
   </tr>
   <tr>
     <td width="116" align="center">
+      <a href="https://github.com/LinCastr/veritas-ai-hackathon-2026">
+        <img src="icons/award-veritas.svg" width="68" height="68" alt="Veritas AI Hackathon 2026" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/LinCastr/veritas-ai-hackathon-2026"><strong>Veritas AI International High School Hackathon</strong></a>
+      <ul>
+        <li>Excellence Award, AI + Health track, with a tuberculosis early-warning model (November 2026)</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="116" align="center">
       <img src="icons/academics-medal.svg" width="68" height="68" alt="Medal" />
     </td>
     <td>

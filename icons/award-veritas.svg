@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" rx="56" fill="#142642"/>
+  <!-- Award ribbon tails -->
+  <path d="M92 150 L74 218 L108 202 L124 222 L128 164 Z" fill="#2A9D8F"/>
+  <path d="M164 150 L182 218 L148 202 L132 222 L128 164 Z" fill="#3DC1A4"/>
+  <!-- Outer medal ring -->
+  <circle cx="128" cy="108" r="64" fill="#3DC1A4"/>
+  <circle cx="128" cy="108" r="50" fill="#142642"/>
+  <!-- Crisp center 5-point star -->
+  <polygon points="128,72 137.5,95 162,97.2 143.4,113.5 149,137.5 128,124.8 107,137.5 112.6,113.5 94,97.2 118.5,95" fill="#FFFFFF"/>
+</svg>
