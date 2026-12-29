@@ -16,6 +16,8 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
   <img src="tech-stack.svg" alt="Python, HTML, CSS, JavaScript, Node.js, Node-RED, MQTT, OPC UA, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
 
+I build my Rust, Lua, Bash, and Qt projects with AI, and I'm still learning them.
+
 <details>
 <summary>Full stack as text</summary>
 
