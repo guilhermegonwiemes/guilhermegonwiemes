@@ -1,8 +1,8 @@
 # Hi there, I'm Guilherme Gon Wiemes
 
-Systems Development Student · LinCastr Co-Founder · Robotics & Industry 4.0 Competitor
+Intern at SENAI/SC · Systems Development Student · LinCastr Co-Founder · Robotics & Industry 4.0 Competitor
 
-I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one, mostly just because it's fun.
+I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one, mostly just because it's fun. I also like where software meets the factory floor, connecting machines and systems with Node-RED, MQTT, and OPC UA.
 
 [Email](mailto:guilherme.wiemes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-gon-wiemes-879920402/) · [LinCastr](https://github.com/LinCastr)
 
@@ -44,7 +44,20 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
     <td>
       <strong>WorldSkills Competition</strong>
       <ul>
-        <li>1st Place Regional Champion (Santa Catarina, Brazil), Industry 4.0 (#48)</li>
+        <li>1st Place Regional Champion (Santa Catarina, Brazil), Industry 4.0 #48 (August 2026)</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="116" align="center">
+      <img src="icons/academics-medal.svg" width="68" height="68" alt="Medal" />
+    </td>
+    <td>
+      <strong>Academics</strong>
+      <ul>
+        <li>Gold Medal, 27th Brazilian Olympiad of Astronomy and Astronautics (2024)</li>
+        <li>Silver Medal, OLITEF, Brazilian Financial Education Olympiad (2025)</li>
+        <li>TOEFL Junior Standard, 895/900 (2025)</li>
       </ul>
     </td>
   </tr>
