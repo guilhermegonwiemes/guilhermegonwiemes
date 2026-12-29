@@ -57,7 +57,7 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
       <ul>
         <li>Gold Medal, 27th Brazilian Olympiad of Astronomy and Astronautics (2024)</li>
         <li>Silver Medal, OLITEF, Brazilian Financial Education Olympiad (2025)</li>
-        <li>TOEFL Junior Standard, 895/900 (2025)</li>
+        <li>TOEFL Junior Standard, 895/900 (2025) · TOEIC, 820/990 (2024)</li>
       </ul>
     </td>
   </tr>
