@@ -151,7 +151,7 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
 ## My Team
 
 <p>
-  <a href="https://github.com/guilhermegonwiemes"><img src="icons/guilherme-v2.png" width="110" height="110" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
+  <a href="https://github.com/guilhermegonwiemes"><img src="icons/guilherme-v3.png" width="110" height="110" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
   <a href="https://github.com/Valcones47"><img src="icons/vitor-v2.png" width="110" height="110" alt="Vitor Gabriel de Oliveira" title="Vitor Gabriel de Oliveira" /></a>
   <a href="https://github.com/DaviPohl"><img src="icons/team-davi.png" width="110" height="110" alt="Davi Pohl" title="Davi Pohl" /></a>
 </p>
