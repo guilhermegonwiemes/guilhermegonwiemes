@@ -13,7 +13,7 @@ I build software, automation, and whatever I find missing on Linux. I daily-driv
 ## Tech Stack
 
 <p align="center">
-  <img src="tech-stack.svg" alt="Python, HTML, CSS, JavaScript, Node.js, Node-RED, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
+  <img src="tech-stack.svg" alt="Python, HTML, CSS, JavaScript, Node.js, Node-RED, MQTT, OPC UA, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
 
 ## Key Achievements
