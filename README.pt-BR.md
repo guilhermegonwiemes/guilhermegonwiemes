@@ -4,7 +4,7 @@
 
 Estagiário no SENAI/SC · Estudante de Desenvolvimento de Sistemas · Cofundador da LinCastr · Competidor de Robótica e Indústria 4.0
 
-Faço software, automação e tudo que eu sinto falta no Linux. Uso CachyOS no dia a dia e, quando acho que uma ferramenta não é eficiente o suficiente, faço uma melhor, quase sempre só porque é divertido. Também curto a parte em que o software encontra o chão de fábrica, conectando máquinas e sistemas com Node-RED, MQTT e OPC UA.
+Faço software, automação e tudo que eu sinto que falta no Linux. Uso CachyOS no dia a dia e, quando acho que uma ferramenta não é eficiente o suficiente, faço uma melhor. Também curto a parte em que o software encontra o chão de fábrica, conectando máquinas e sistemas com Node-RED, MQTT e OPC UA.
 
 [E-mail](mailto:guilherme.wiemes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-gon-wiemes-879920402/) · [LinCastr](https://github.com/LinCastr)
 
@@ -118,7 +118,7 @@ Meus projetos em Rust, Lua, Bash e Qt são feitos com IA, e ainda estou aprenden
     </td>
     <td>
       <a href="https://github.com/LinCastr/linmods"><strong>lin-mods</strong></a><br />
-      Gerenciador de mods nativo pra Linux, pra jogos da Steam, Heroic, Lutris, Bottles e Faugus. Tem Nexus Mods, Thunderstore, GameBanana, perfis e dá pra desfazer tudo.
+      Gerenciador de mods nativo para Linux, para jogos da Steam, Heroic, Lutris, Bottles e Faugus. Tem Nexus Mods, Thunderstore, GameBanana, perfis e dá para desfazer tudo.
     </td>
     <td width="76" align="center">
       <a href="https://github.com/LinCastr/linmods/stargazers">
@@ -150,7 +150,7 @@ Meus projetos em Rust, Lua, Bash e Qt são feitos com IA, e ainda estou aprenden
     </td>
     <td>
       <a href="https://github.com/LinCastr/hollow-wired"><strong>hollow-wired</strong></a><br />
-      Shell de desktop pra Hyprland, responsivo e acelerado por hardware. Feito com Quickshell e Lua, com temas Material You dinâmicos e suporte a GPU híbrida.
+      Shell de desktop para Hyprland, responsivo e acelerado por hardware. Feito com Quickshell e Lua, com temas Material You dinâmicos e suporte a GPU híbrida.
     </td>
     <td width="76" align="center">
       <a href="https://github.com/LinCastr/hollow-wired/stargazers">
