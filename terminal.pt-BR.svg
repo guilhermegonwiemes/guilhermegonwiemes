@@ -18,8 +18,8 @@
   <rect x="160" y="224" width="22" height="14" rx="3" fill="#7aa2f7"/>
   <rect x="188" y="224" width="22" height="14" rx="3" fill="#bb9af7"/>
   <text x="32" y="272" xml:space="preserve"><tspan fill="#7aa2f7">~ </tspan><tspan fill="#bb9af7">❯ </tspan><tspan fill="#c0caf5">cat sobre.txt</tspan></text>
-  <text x="32" y="298" fill="#c0caf5">Software, automação e o que mais faltar no Linux.</text>
-  <text x="32" y="322" fill="#c0caf5">Se uma ferramenta me atrapalha, eu faço uma melhor.</text>
+  <text x="32" y="298" fill="#c0caf5">Software, automação e tudo que falta no Linux.</text>
+  <text x="32" y="322" fill="#c0caf5">Se uma ferramenta me atrapalha, faço uma melhor.</text>
   <text x="32" y="356" xml:space="preserve"><tspan fill="#7aa2f7">~ </tspan><tspan fill="#bb9af7">❯ </tspan></text>
   <rect x="66" y="342" width="9" height="18" fill="#c0caf5"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
 </svg>

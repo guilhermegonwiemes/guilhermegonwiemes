@@ -2,14 +2,14 @@
 
 [English](https://github.com/guilhermegonwiemes) · **Português**
 
-Estágio no SENAI/SC · Estudante de Desenvolvimento de Sistemas · Cofundação da LinCastr · Competições de Robótica e Indústria 4.0
+Estagiário no SENAI/SC · Estudante de Desenvolvimento de Sistemas · Cofundador da LinCastr · Competidor de Robótica e Indústria 4.0
 
-Eu crio software, automação e o que mais eu sentir falta no Linux. Uso o CachyOS no dia a dia e, quando uma ferramenta não me parece eficiente o bastante, escrevo uma melhor, quase sempre só porque é divertido. Também gosto de quando o software chega ao chão de fábrica, conectando máquinas e sistemas com Node-RED, MQTT e OPC UA.
+Faço software, automação e tudo que eu sinto falta no Linux. Uso CachyOS no dia a dia e, quando acho que uma ferramenta não é eficiente o suficiente, faço uma melhor, quase sempre só porque é divertido. Também curto a parte em que o software encontra o chão de fábrica, conectando máquinas e sistemas com Node-RED, MQTT e OPC UA.
 
 [E-mail](mailto:guilherme.wiemes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-gon-wiemes-879920402/) · [LinCastr](https://github.com/LinCastr)
 
 <p align="center">
-  <img src="terminal.pt-BR.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automação e o que mais faltar no Linux. Se uma ferramenta me atrapalha, eu faço uma melhor." />
+  <img src="terminal.pt-BR.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell / QML, Python, JS, Rust, Lua, Bash. Software, automação e tudo que falta no Linux. Se uma ferramenta me atrapalha, faço uma melhor." />
 </p>
 
 ## Tecnologias
@@ -18,10 +18,10 @@ Eu crio software, automação e o que mais eu sentir falta no Linux. Uso o Cachy
   <img src="tech-stack.svg" alt="Python, HTML, CSS, JavaScript, Node.js, Node-RED, MQTT, OPC UA, Rust, Lua, Bash, Qt, MySQL, Git, GitHub, Docker, PolyScope, Linux, Arch, CachyOS, Hyprland, Windows" />
 </p>
 
-Faço meus projetos em Rust, Lua, Bash e Qt com IA, e ainda estou aprendendo essas tecnologias.
+Meus projetos em Rust, Lua, Bash e Qt são feitos com IA, e ainda estou aprendendo essas tecnologias.
 
 <details>
-<summary>Lista completa em texto</summary>
+<summary>Ver tudo em texto</summary>
 
 - **Linguagens:** Python, JavaScript, Rust, Lua, Bash, HTML, CSS
 - **Indústria e robótica:** Node-RED, MQTT, OPC UA, PolyScope
@@ -81,7 +81,7 @@ Faço meus projetos em Rust, Lua, Bash e Qt com IA, e ainda estou aprendendo ess
       <img src="icons/academics-medal.svg" width="68" height="68" alt="Medalha" />
     </td>
     <td>
-      <strong>Vida acadêmica</strong>
+      <strong>Estudos</strong>
       <ul>
         <li>Medalha de ouro, 27ª Olimpíada Brasileira de Astronomia e Astronáutica (2024)</li>
         <li>Medalha de prata, OLITEF, olimpíada brasileira de educação financeira (2025)</li>
@@ -102,7 +102,7 @@ Faço meus projetos em Rust, Lua, Bash e Qt com IA, e ainda estou aprendendo ess
     </td>
     <td>
       <a href="https://github.com/LinCastr/linmin-vpn"><strong>linmin-vpn</strong></a><br />
-      Interface nativa para o Radmin VPN no Linux: ícone na bandeja, sem terminal e sem pedir senha do sudo.
+      Radmin VPN no Linux com interface nativa: fica na bandeja, sem terminal e sem ficar pedindo senha.
     </td>
     <td width="76" align="center">
       <a href="https://github.com/LinCastr/linmin-vpn/stargazers">
@@ -118,7 +118,7 @@ Faço meus projetos em Rust, Lua, Bash e Qt com IA, e ainda estou aprendendo ess
     </td>
     <td>
       <a href="https://github.com/LinCastr/linmods"><strong>lin-mods</strong></a><br />
-      Gerenciador de mods nativo para Linux, para jogos da Steam, Heroic, Lutris, Bottles e Faugus: Nexus Mods, Thunderstore, GameBanana, perfis e reversão completa.
+      Gerenciador de mods nativo pra Linux, pra jogos da Steam, Heroic, Lutris, Bottles e Faugus. Tem Nexus Mods, Thunderstore, GameBanana, perfis e dá pra desfazer tudo.
     </td>
     <td width="76" align="center">
       <a href="https://github.com/LinCastr/linmods/stargazers">
@@ -134,7 +134,7 @@ Faço meus projetos em Rust, Lua, Bash e Qt com IA, e ainda estou aprendendo ess
     </td>
     <td>
       <a href="https://github.com/LinCastr/linblox-studio"><strong>linblox-studio</strong></a><br />
-      Bootstrapper nativo, gerenciador de Wine/DXVK, AppImage portátil e estúdio de jogos com IA para o Roblox Studio no Linux.
+      Roblox Studio no Linux: bootstrapper nativo, gerenciador de Wine/DXVK, AppImage portátil e estúdio de jogos com IA.
     </td>
     <td width="76" align="center">
       <a href="https://github.com/LinCastr/linblox-studio/stargazers">
@@ -150,7 +150,7 @@ Faço meus projetos em Rust, Lua, Bash e Qt com IA, e ainda estou aprendendo ess
     </td>
     <td>
       <a href="https://github.com/LinCastr/hollow-wired"><strong>hollow-wired</strong></a><br />
-      Shell de desktop para Hyprland, responsivo e acelerado por hardware, feito com Quickshell e Lua, com temas dinâmicos Material You e gerenciamento de GPU híbrida.
+      Shell de desktop pra Hyprland, responsivo e acelerado por hardware. Feito com Quickshell e Lua, com temas Material You dinâmicos e suporte a GPU híbrida.
     </td>
     <td width="76" align="center">
       <a href="https://github.com/LinCastr/hollow-wired/stargazers">
@@ -170,13 +170,13 @@ Faço meus projetos em Rust, Lua, Bash e Qt com IA, e ainda estou aprendendo ess
       </a>
     </td>
     <td>
-      <a href="https://github.com/LinCastr"><strong>LinCastr</strong></a> · <em>Cofundação</em><br />
-      Levamos software para o Linux. Criamos ferramentas nativas de código aberto e ports dos aplicativos que as pessoas usam todos os dias: Linux em primeiro lugar, práticos e sem excessos.
+      <a href="https://github.com/LinCastr"><strong>LinCastr</strong></a> · <em>Cofundador</em><br />
+      A gente leva software pro Linux. Fazemos ferramentas nativas open source e ports dos apps que todo mundo usa no dia a dia: Linux primeiro, prático e sem bloat.
     </td>
   </tr>
 </table>
 
-## Minha equipe
+## Meu time
 
 <p>
   <a href="https://github.com/guilhermegonwiemes"><img src="icons/guilherme-v3.png" width="110" height="110" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
