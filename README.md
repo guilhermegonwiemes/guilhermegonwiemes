@@ -1,5 +1,7 @@
 # Hi there, I'm Guilherme Gon Wiemes
 
+**English** · [Português](https://github.com/guilhermegonwiemes/guilhermegonwiemes/blob/main/README.pt-BR.md)
+
 Intern at SENAI/SC · Systems Development Student · LinCastr Co-Founder · Robotics & Industry 4.0 Competitor
 
 I build software, automation, and whatever I find missing on Linux. I daily-drive CachyOS, and when a tool doesn't feel efficient enough, I write a better one, mostly just because it's fun. I also like where software meets the factory floor, connecting machines and systems with Node-RED, MQTT, and OPC UA.

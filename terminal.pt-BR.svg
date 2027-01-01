@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" width="640" height="384" font-family="JetBrains Mono, Fira Code, DejaVu Sans Mono, monospace" font-size="15">
+  <rect x="1" y="1" width="638" height="382" rx="14" fill="#1a1b26" stroke="#7aa2f7" stroke-width="2"/>
+  <circle cx="28" cy="24" r="6" fill="#f7768e"/>
+  <circle cx="48" cy="24" r="6" fill="#e0af68"/>
+  <circle cx="68" cy="24" r="6" fill="#9ece6a"/>
+  <text x="320" y="29" text-anchor="middle" fill="#565f89" font-size="13">kitty</text>
+  <line x1="1" y1="46" x2="639" y2="46" stroke="#292e42"/>
+  <text x="32" y="80" xml:space="preserve"><tspan fill="#7aa2f7">~ </tspan><tspan fill="#bb9af7">❯ </tspan><tspan fill="#c0caf5">fastfetch</tspan></text>
+  <text x="48" y="114" xml:space="preserve"><tspan fill="#7aa2f7">os</tspan></text><text x="130" y="114" xml:space="preserve"><tspan fill="#c0caf5">CachyOS</tspan></text>
+  <text x="48" y="138" xml:space="preserve"><tspan fill="#7aa2f7">wm</tspan></text><text x="130" y="138" xml:space="preserve"><tspan fill="#c0caf5">Hyprland</tspan></text>
+  <text x="48" y="162" xml:space="preserve"><tspan fill="#7aa2f7">shell</tspan></text><text x="130" y="162" xml:space="preserve"><tspan fill="#c0caf5">fish</tspan></text>
+  <text x="48" y="186" xml:space="preserve"><tspan fill="#7aa2f7">ui</tspan></text><text x="130" y="186" xml:space="preserve"><tspan fill="#c0caf5">Quickshell / QML</tspan></text>
+  <text x="48" y="210" xml:space="preserve"><tspan fill="#7aa2f7">lang</tspan></text><text x="130" y="210" xml:space="preserve"><tspan fill="#c0caf5">Python, JS, Rust, Lua, Bash</tspan></text>
+  <rect x="48" y="224" width="22" height="14" rx="3" fill="#f7768e"/>
+  <rect x="76" y="224" width="22" height="14" rx="3" fill="#e0af68"/>
+  <rect x="104" y="224" width="22" height="14" rx="3" fill="#9ece6a"/>
+  <rect x="132" y="224" width="22" height="14" rx="3" fill="#7dcfff"/>
+  <rect x="160" y="224" width="22" height="14" rx="3" fill="#7aa2f7"/>
+  <rect x="188" y="224" width="22" height="14" rx="3" fill="#bb9af7"/>
+  <text x="32" y="272" xml:space="preserve"><tspan fill="#7aa2f7">~ </tspan><tspan fill="#bb9af7">❯ </tspan><tspan fill="#c0caf5">cat sobre.txt</tspan></text>
+  <text x="32" y="298" fill="#c0caf5">Software, automação e o que mais faltar no Linux.</text>
+  <text x="32" y="322" fill="#c0caf5">Se uma ferramenta me atrapalha, eu faço uma melhor.</text>
+  <text x="32" y="356" xml:space="preserve"><tspan fill="#7aa2f7">~ </tspan><tspan fill="#bb9af7">❯ </tspan></text>
+  <rect x="66" y="342" width="9" height="18" fill="#c0caf5"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
+</svg>
